@@ -1,9 +1,7 @@
 import streamlit as st
-import os
-from dotenv import load_dotenv
 
-load_dotenv()
-api_key = os.environ['OPEN_API_KEY']
+
+api_key = st.secrets['openai_key']
 st.header('PoemGen App')
 st.divider()
 prompt = st.text_input('Enter an Idea:', placeholder='Enter here..')
